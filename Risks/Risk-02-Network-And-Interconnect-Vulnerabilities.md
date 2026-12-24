@@ -96,7 +96,6 @@ In a shared AI environment, a malicious tenant abuses RDMA-capable devices, shar
 - **CVE-2024-0101.** Mellanox OS ipfilter bypass. https://nvd.nist.gov/vuln/detail/CVE-2024-0101
 - **ReDMArk: Bypassing RDMA Security Mechanisms.** Rothenberger et al., USENIX Security 2021. Demonstrates weaknesses in RDMA memory-access credentials enabling unauthorized remote reads and writes. https://www.usenix.org/system/files/sec21-rothenberger.pdf
 - **NeVerMore: Exploiting RDMA Mistakes in NVMe-oF Storage Applications.** Taranov et al., arXiv 2022. RDMA vulnerabilities in storage applications. https://arxiv.org/abs/2202.08080
-- **Distributed Training Attack Surface.** Red Teams AI. Security analysis of distributed training communication and orchestration. https://redteams.ai/topics/training-pipeline/advanced/distributed-training
 - **Noisy Neighbor: Exploiting RDMA for Resource Exhaustion in Containerized Clouds.** SecAssure 2025. RDMA-based denial-of-service in shared container environments. https://arxiv.org/abs/2510.12629
 - **RFC 4391, Transmission of IP over InfiniBand.** IETF. Section 13 covers security considerations for IPoIB deployments. https://www.rfc-editor.org/rfc/rfc4391
 - **NIST SP 800-53 Rev. 5, Security and Privacy Controls for Information Systems and Organizations.** https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final

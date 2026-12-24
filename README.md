@@ -147,6 +147,8 @@ This is a living document. AI infrastructure is evolving rapidly, and so are the
 
 Contributions are tracked in the open: see [CONTRIBUTING.md](CONTRIBUTING.md) for how to propose changes. Work happens through [GitHub Issues](https://github.com/OWASP/OWASP-Top-10-Neocloud-and-AI-Data-Center-Security-Risks/issues) and pull requests, with discussion in [#project-neocloud-ai-infrastructure](https://owasp.slack.com/archives/C0C7MBFJLD6) on the [OWASP Slack](https://owasp.org/slack/invite).
 
+See the [project charter](CHARTER.md) for our goals and scope, and [How We Work](GOVERNANCE.md) for roles, decisions and meetings.
+
 ## License
 
 Content in this repository is licensed under [CC BY-NC-SA 4.0](LICENSE).
