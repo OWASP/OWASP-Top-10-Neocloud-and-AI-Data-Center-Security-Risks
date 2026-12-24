@@ -1,4 +1,4 @@
-# FORGE-05: AI Infrastructure Supply Chain Compromise
+# Risk 05: AI Infrastructure Supply Chain Compromise
 
 | Risk Level | Likelihood | Impact | Detection Difficulty |
 |---|---|---|---|
@@ -18,7 +18,7 @@ Both lanes share the same core problem: components are often trusted because the
 
 Much of this risk is addressable with widely available controls: signed images/artifacts, build provenance, dependency pinning, SBOMs, registry scanning, controlled internal mirrors, and safer model formats like safetensors. Exposure concentrates where these controls aren't adopted or where artifacts flow directly from public sources into production.
 
-> **See also:** [FORGE-10: Vendor Embargo Gaps & Patch Velocity Failures](FORGE-10-Vendor-Embargo-Gaps-And-Patch-Velocity-Failures.md) for container runtime and driver patching risks.
+> **See also:** [Risk 10: Vendor Embargo Gaps & Patch Velocity Failures](Risk-10-Vendor-Embargo-Gaps-And-Patch-Velocity-Failures.md) for container runtime and driver patching risks.
 
 ## Impact and Failure Modes
 
@@ -102,3 +102,4 @@ An attacker obtains a server vendor's firmware signing key and produces a malici
 - **Chainguard Images Documentation.** Chainguard. Minimal, hardened container base images. https://edu.chainguard.dev/chainguard/chainguard-images/
 - **Exporting a Software Bill of Materials.** GitHub. SBOM generation for dependency tracking. https://docs.github.com/en/code-security/supply-chain-security/understanding-your-software-supply-chain/exporting-a-software-bill-of-materials-for-your-repository
 - **Data Scientists Targeted by Malicious Hugging Face ML Models with Silent Backdoor.** JFrog, 2024. Backdoored pickle checkpoints discovered on Hugging Face Hub. https://jfrog.com/blog/data-scientists-targeted-by-malicious-hugging-face-ml-models-with-silent-backdoor/
+- **Compromised PyTorch-nightly Dependency Chain Between December 25th and December 30th, 2022.** PyTorch Foundation, 2022. Advisory on a malicious torchtriton package on PyPI that was installed in place of the legitimate dependency on PyTorch's nightly index. https://pytorch.org/blog/compromised-nightly-dependency/
